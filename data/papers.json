@@ -1,0 +1,178 @@
+[
+  {
+    "year": "2026",
+    "title": "PolicySim: An LLM-Based Agent Social Simulation Sandbox for Proactive Policy Optimization",
+    "theme": "平台治理、推荐/内容干预、政策优化、contextual bandit",
+    "source": "arXiv",
+    "url": "https://arxiv.org/abs/2603.19649",
+    "category": "policy-simulation"
+  },
+  {
+    "year": "2026",
+    "title": "LLM Powered Social Digital Twins: A Framework for Simulating Population Behavioral Response to Policy Interventions",
+    "theme": "社会数字孪生、人口行为响应、公共政策反事实",
+    "source": "arXiv",
+    "url": "https://arxiv.org/abs/2601.06111",
+    "category": "policy-simulation"
+  },
+  {
+    "year": "2025",
+    "title": "LLM Economist: Large Population Models and Mechanism Design in Multi-Agent Generative Simulacra",
+    "theme": "税制、劳动供给、机制设计、福利评估",
+    "source": "arXiv",
+    "url": "https://arxiv.org/abs/2507.15815",
+    "category": "economics"
+  },
+  {
+    "year": "2025",
+    "title": "What Makes LLM Agent Simulations Useful for Policy Practice? An Iterative Design Study in Emergency Preparedness",
+    "theme": "应急管理、政策实践、13,000 agent、stakeholder-in-the-loop",
+    "source": "arXiv / CMU",
+    "url": "https://arxiv.org/abs/2509.21868",
+    "category": "policy-practice"
+  },
+  {
+    "year": "2025",
+    "title": "Investigating Prosocial Behavior Theory in LLM Agents under Policy-Induced Inequities",
+    "theme": "制度不平等、亲社会行为、公平惩罚、政策诱导差异",
+    "source": "arXiv",
+    "url": "https://arxiv.org/abs/2505.15857",
+    "category": "social-behavior"
+  },
+  {
+    "year": "2026",
+    "title": "LLM-Agent-based Social Simulation for Attitude Diffusion",
+    "theme": "态度扩散、移民政策、舆论演化、小世界网络",
+    "source": "arXiv",
+    "url": "https://arxiv.org/abs/2604.03898",
+    "category": "social-behavior"
+  },
+  {
+    "year": "2025",
+    "title": "AgentSociety: A Parallelized Framework for Simulating Large-Scale LLM Agents with Realistic Environments and Interactions",
+    "theme": "大规模社会仿真、真实环境反馈、并行 agent",
+    "source": "ACL Industry Track",
+    "url": "https://aclanthology.org/2025.acl-industry.94/",
+    "category": "platform"
+  },
+  {
+    "year": "2025",
+    "title": "GenSim: A General Social Simulation Platform with Large Language Model based Agents",
+    "theme": "通用社会仿真平台、长期仿真、10 万 agent",
+    "source": "NAACL Demo",
+    "url": "https://aclanthology.org/2025.naacl-demo.15/",
+    "category": "platform"
+  },
+  {
+    "year": "2025",
+    "title": "SocioVerse: A World Model for Social Simulation Powered by LLM Agents and A Pool of 10 Million Real-World Users",
+    "theme": "真实用户池、政治/新闻/经济社会动态、world model",
+    "source": "arXiv",
+    "url": "https://arxiv.org/abs/2504.10157",
+    "category": "platform"
+  },
+  {
+    "year": "2025",
+    "title": "CitySim: Modeling Urban Behaviors and City Dynamics with Large-Scale LLM-Driven Agent Simulation",
+    "theme": "城市治理、居民日程、空间行为、拥挤度/地点热度",
+    "source": "arXiv",
+    "url": "https://arxiv.org/abs/2506.21805",
+    "category": "urban"
+  },
+  {
+    "year": "2025",
+    "title": "Large Population Models",
+    "theme": "百万级人口仿真、AgentTorch、政策干预前置测试",
+    "source": "arXiv / MIT Media Lab ecosystem",
+    "url": "https://arxiv.org/abs/2507.09901",
+    "category": "platform"
+  },
+  {
+    "year": "2025",
+    "title": "On the Limits of Agency in Agent-Based Models",
+    "theme": "LLM archetypes、8.4M NYC agent、规模与行为复杂度权衡",
+    "source": "AAMAS 2025 / arXiv",
+    "url": "https://arxiv.org/abs/2409.10568",
+    "category": "platform"
+  },
+  {
+    "year": "2025/2026",
+    "title": "The PIMMUR Principles: Ensuring Validity in Collective Behavior of LLM Societies",
+    "theme": "仿真有效性、agent profile、interaction、memory、control、realism",
+    "source": "arXiv",
+    "url": "https://arxiv.org/abs/2509.18052",
+    "category": "validity"
+  },
+  {
+    "year": "2026",
+    "title": "AI Agents Alone Are Not (Yet) Sufficient for Social Simulation",
+    "theme": "方法论批判、社会仿真边界、agent-only 局限",
+    "source": "arXiv",
+    "url": "https://arxiv.org/abs/2603.00113",
+    "category": "validity"
+  },
+  {
+    "year": "2026",
+    "title": "SLALOM: Simulation Lifecycle Analysis via Longitudinal Observation Metrics for Social Simulation",
+    "theme": "轨迹验证、longitudinal metrics、过程有效性",
+    "source": "arXiv",
+    "url": "https://arxiv.org/abs/2604.11466",
+    "category": "validity"
+  },
+  {
+    "year": "2025",
+    "title": "LLM Social Simulations Are a Promising Research Method",
+    "theme": "研究方法论、适用边界、context-rich prompting、fine-tuning",
+    "source": "ICML 2025 / arXiv",
+    "url": "https://arxiv.org/abs/2504.02234",
+    "category": "validity"
+  },
+  {
+    "year": "2026",
+    "title": "Worldlines in the Mean Field: LLM Social Simulation of a Real Town",
+    "theme": "真实城镇、长期信念更新、mean-field conditioning、政策议题",
+    "source": "OpenReview / ACL ARR 2026 May submission",
+    "url": "https://openreview.net/forum?id=mv3FztEKyZ",
+    "category": "social-behavior"
+  },
+  {
+    "year": "2025",
+    "title": "AI Metropolis: Scaling Large Language Model-based Multi-Agent Simulation with Out-of-order Execution",
+    "theme": "LLM 多 agent 仿真调度、并行执行、性能加速",
+    "source": "MLSys 2025 / Stanford MAST",
+    "url": "https://mast.stanford.edu/pubs/ai_metropolis_scaling_large_language_model_based_multi_agent_simulation_with_out_of_order_execution/",
+    "category": "platform"
+  },
+  {
+    "year": "2024/2025",
+    "title": "Generative Agent Simulations of 1,000 People",
+    "theme": "真实访谈、人格/行为复现、人类行为模拟",
+    "source": "Stanford HAI",
+    "url": "https://hai.stanford.edu/policy/simulating-human-behavior-with-ai-agents?sf225800334=1",
+    "category": "university-project"
+  },
+  {
+    "year": "2025",
+    "title": "Simulating and Experimenting with Social Media Mobilization Using LLM Agents / LLM-SocioPol",
+    "theme": "社交媒体动员、政治行为、投票干预、20,000 agent",
+    "source": "Stanford GSB",
+    "url": "https://www.gsb.stanford.edu/insights/researchers-build-virtual-world-run-experiments-over-over",
+    "category": "university-project"
+  },
+  {
+    "year": "2026",
+    "title": "PoliSim Workshop",
+    "theme": "政策仿真 workshop、HCI/AI/政策实践交叉",
+    "source": "CHI 2026 workshop",
+    "url": "https://polisim.net/",
+    "category": "community"
+  },
+  {
+    "year": "2025",
+    "title": "AgentTorch",
+    "theme": "大规模可微 ABM 框架、Large Population Models 工程底座",
+    "source": "GitHub / MIT ecosystem",
+    "url": "https://github.com/AgentTorch/AgentTorch",
+    "category": "platform"
+  }
+]
